@@ -23,10 +23,6 @@
             <id>placeholderapi</id>
             <url>https://extendedclip.com</url>
         </repository>
-        <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
-        </repository>
     </repositories>
 
     <dependencies>
@@ -37,7 +33,7 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.MilkBowl</groupId>
+            <groupId>net.milkbowl.vault</groupId>
             <artifactId>VaultAPI</artifactId>
             <version>1.7</version>
             <scope>provided</scope>
@@ -54,3 +50,4 @@
         <finalName>SkyGen-${project.version}</finalName>
     </build>
 </project>
+

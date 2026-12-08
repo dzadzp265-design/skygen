@@ -1,1 +1,34 @@
+name: SkyGen
+version: 1.0.0
+main: com.skygen.SkyGenPlugin
+api-version: '1.18'
+description: Kompletny plugin generatorów SkyGen
+author: You
+softdepend: [Vault, PlaceholderAPI]
 
+commands:
+  skygen:
+    description: Główna komenda SkyGen
+    usage: /skygen <create|give|teleport|delete|list|reload|kit|shop|top|rank|upgrade|gui>
+    aliases: [sg, skygenerator]
+
+permissions:
+  skygen.admin:
+    description: Pełny dostęp
+    default: op
+    children:
+      skygen.use: true
+      skygen.rank: true
+      skygen.shop: true
+  skygen.use:
+    description: Podstawowe użycie
+    default: true
+  skygen.rank:
+    description: Zmiana rang
+    default: op
+  skygen.shop:
+    description: Dostęp do sklepu
+    default: true
+  skygen.kit.starter:
+    description: Dostęp do kitu Starter
+    default: true
